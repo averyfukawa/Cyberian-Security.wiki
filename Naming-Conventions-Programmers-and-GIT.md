@@ -30,6 +30,15 @@ Provide a name (or team-recognizable alias) for the affected file(s)
 #### If  `[CHANGE]`,  `[FIX]`
 
 Address or describe the resolved problem or the change of file(s)
+## Commit example:
+
+[ADD] Movement script for player
+
+[CHANGE] SFX Script public static variables to just public
+
+[FIX] Bug where clicking in empty spaces would give array out of bounds exception in highlighter script
+
+[REMOVE] Redundant prototyping scripts that were unused
 
 ## Commit Structure
 
@@ -40,7 +49,6 @@ Address or describe the resolved problem or the change of file(s)
 
  * **Important:** Include the `*.meta` file(s) corresponding to your original file(s) (if changed)
  * Do not include any changes that have nothing to do with the commit's intent
-
 
 # Code conventions
 
