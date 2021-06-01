@@ -52,5 +52,3 @@ This consist out of a string which is the original word, and a list of DcDifficu
 
 ### DcList
 This consists only of a list of Discrepancy objects. Making it a list of original words with a list of discrepancies.
-
-> The reason why we made an artificial dictionary was because a regular dictionary isn't serializable
