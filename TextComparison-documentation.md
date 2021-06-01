@@ -1,4 +1,4 @@
-# Text comparison ducumentation
+# Text comparison documentation
 Text comparison is the minigame where you select a suspicious element form a text/image. This is currently the only minigame implemented into the acutal game, with the other minigames having been created but not being used yet. TextComparison uses TextMeshPro to find on which part you clicked.
  ***
 ## All text comparison scripts
@@ -13,6 +13,8 @@ Text comparison is the minigame where you select a suspicious element form a tex
 * ClickableText (Used on every interactable piece of text in textComparison)
 * ImageDiscrepancy (used on every selectable image in textComparison)
 * TextCreator (The script where in the unity editor you create discrepancies)
+
+> The reason why we made an artificial dictionary was because a regular dictionary isn't serializable
 
 ### Artificial dictionaries
 * DcDifficultyStringDictionary
