@@ -14,12 +14,11 @@ Text comparison is the minigame where you select a suspicious element form a tex
 * ImageDiscrepancy (used on every selectable image in textComparison)
 * TextCreator (The script where in the unity editor you create discrepancies)
 
-> The reason why we made an artificial dictionary was because a regular dictionary isn't serializable
-
 ### Artificial dictionaries
 * DcDifficultyStringDictionary
 * Discrepancy
 * DcList
+> The reason why we made an artificial dictionary was because a regular dictionary isn't serializable
 ***
 ## Description of scripts
 
