@@ -11,7 +11,11 @@ Welcome to the wiki for Digitective!
 
 **Functionalities:**
 [Help Folder and Stickynotes](https://github.com/averyfukawa/Cyberian-Security/wiki/Help-Folder-and-Sticky-Notes)
+
 [Main Menu (Folder Menu)](https://github.com/averyfukawa/Cyberian-Security/wiki/Main-Menu-(Folder-Menu))
+
 [Printer and Printing](https://github.com/averyfukawa/Cyberian-Security/wiki/Printer-and-Printing)
+
 [Tutorial and Monologue Visualizer](https://github.com/averyfukawa/Cyberian-Security/wiki/Tutorial-and-Monologue-Visualizer)
+
 [Virtual Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
