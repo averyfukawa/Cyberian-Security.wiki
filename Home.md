@@ -10,6 +10,7 @@ Welcome to the wiki for Digitective!
 [Scene Documentation](https://github.com/averyfukawa/Cyberian-Security/wiki/Scene-Documentation)
 
 **Functionalities:**
+
 [Help Folder and Stickynotes](https://github.com/averyfukawa/Cyberian-Security/wiki/Help-Folder-and-Sticky-Notes)
 
 [Main Menu (Folder Menu)](https://github.com/averyfukawa/Cyberian-Security/wiki/Main-Menu-(Folder-Menu))
