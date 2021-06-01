@@ -1,4 +1,4 @@
-Welcome to the Cyberian-Security wiki!
+Welcome to the wiki for Digitective!
 
 ***
 
@@ -6,3 +6,12 @@ Welcome to the Cyberian-Security wiki!
 [Naming Conventions Programmers and GIT commits](https://github.com/averyfukawa/Cyberian-Security/wiki/Naming-Conventions-Programmers-and-GIT)
 
 [Naming Conventions Artists](https://github.com/averyfukawa/Cyberian-Security/wiki/Artist-Naming-Conventions)
+
+[Scene Documentation](https://github.com/averyfukawa/Cyberian-Security/wiki/Scene-Documentation)
+
+**Functionalities:**
+[Help Folder and Stickynotes](https://github.com/averyfukawa/Cyberian-Security/wiki/Help-Folder-and-Sticky-Notes)
+[Main Menu (Folder Menu)](https://github.com/averyfukawa/Cyberian-Security/wiki/Main-Menu-(Folder-Menu))
+[Printer and Printing](https://github.com/averyfukawa/Cyberian-Security/wiki/Printer-and-Printing)
+[Tutorial and Monologue Visualizer](https://github.com/averyfukawa/Cyberian-Security/wiki/Tutorial-and-Monologue-Visualizer)
+[Virtual Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
