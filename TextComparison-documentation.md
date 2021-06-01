@@ -44,8 +44,6 @@ The answers get automatically created by comparing the first textField with the 
 
 > HtmlIfyString(string original, int startCount): This inserts links into the string provided, links make it possible for TextMeshPro to recognize onClick events in text. The index used for the links is the startCount.
 
-### The reason why we made an artificial dictionary was because a regular dictionary isn't serializable
-
 ### DcDifficultyStringDictionary
 This consists of a string which is the discrepancy word, and an int which is the difficulty of said word.
 
@@ -54,3 +52,5 @@ This consist out of a string which is the original word, and a list of DcDifficu
 
 ### DcList
 This consists only of a list of Discrepancy objects. Making it a list of original words with a list of discrepancies.
+
+> The reason why we made an artificial dictionary was because a regular dictionary isn't serializable
