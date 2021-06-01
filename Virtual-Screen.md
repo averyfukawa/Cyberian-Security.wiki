@@ -1,0 +1,4 @@
+The virtual screen is a system that works around inherent limitations within TextMeshPro. This is done by keeping a seperate canvas state for when the player is interacting with the ingame Monitor (which is called the virtual screen from here on), and one that renders to a texture used to placehold for it when the player is not at the computer.
+It uses the VirtualScreenSpaceCanvaser script as well as the VirtualScreenCanvas and VCCamera objects.
+
+The way this works is by switching the properties of the underlying canvas to overlay and rendertexture respectively, and then switching all of the canvas elements to a different transform parent. This latter step is necessary because the virtual screen only takes up part of the total screen area due to monitor borders and general camera framing, while the other view has to span the entire screen area for the render texture to work correctly.
