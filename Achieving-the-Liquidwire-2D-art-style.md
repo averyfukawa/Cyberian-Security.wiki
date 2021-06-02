@@ -11,7 +11,7 @@ Now the parts of the object that are the side/top/front/back parts, should be sh
 
 The way to go around this is to add a layer above the base shape layer, set it to clipping and pick colours accordingly. You can either set this layer to multiply and reduce its opacity, or do it 'manually'. This means colourpicking the base colour, change it to a slightly darker (or more saturated) value and shift the colour wheel around a bit to give it a better 'pop' at the end. 
 
-![Base shading - colour picked VS multiply](https://64.media.tumblr.com/b3e29f28a05ac006040c0f704061d90d/c5b995503cad9613-53/s640x960/17ce8cd855afaae2fe6847d478d4b8d734d4d4b0.png## )
+![Base shading - colour picked VS multiply](https://64.media.tumblr.com/9de45afe1ffe039d0905b3767a884e0c/c5b995503cad9613-cb/s640x960/d96c79da2e5fc2414b42a401caa7e1894009116c.png)
 
 Do this for all the basic parts of the object, so you should end up with a 3D looking shape. 
 
