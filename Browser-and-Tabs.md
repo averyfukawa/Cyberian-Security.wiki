@@ -1,0 +1,8 @@
+This functionality concerns the in game Browser environment and its various navigation options.
+It uses a lot of prefabs from the Prefabs>Websites folder, as well as the following scripts:
+- BrowserManager (this script mostly handles the various ways to switch between active tabs and the buttons that are present anywhere within the browser such as the print button)
+- WebsiteScroller (this poorly named script handles the setting of the font size for the body of a website. Since it can not be set to auto, since it is supposed to be scrollable, but it also has to adjust for printing purposes. This is done by matching the website header, which is set to auto.)
+-Tab/TabInfo (these classes are used to generate and handle information on tabs during runtime, TabInfo contains all the information necessary for a fully functional new tab to be created, Tab contains all the info a given tab has to contain about itself to be usable by adjacent systems such as Printing and the EmailInbox)
+- WebLinkText (this script uses a Tab and a designated link in the TextMeshProUGUI of the website to open/navigate to a new Tab in the browser)
+- EmailInbox (this script only holds information regarding the currently listed emails in what is essentially the mission select screen of the game)
+- EmailListing (this holds the information that is necessary for any given case to be started. It also takes care of the visual styling of the listing and contains a button method for the mission selection)
