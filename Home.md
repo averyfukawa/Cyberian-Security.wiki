@@ -20,3 +20,6 @@ Welcome to the wiki for Digitective!
 [Tutorial and Monologue Visualizer](https://github.com/averyfukawa/Cyberian-Security/wiki/Tutorial-and-Monologue-Visualizer)
 
 [Virtual Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
+
+**Scripts:**
+[TextComparison](https://github.com/averyfukawa/Cyberian-Security/wiki/TextComparison-documentation)
