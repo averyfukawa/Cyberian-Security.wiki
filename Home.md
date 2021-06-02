@@ -29,6 +29,8 @@ Welcome to the wiki for Digitective!
 
 [TextComparison](https://github.com/averyfukawa/Cyberian-Security/wiki/TextComparison-documentation)
 
+[PointCalculation](https://github.com/averyfukawa/Cyberian-Security/wiki/PointsCalculation-documentation)
+
 **Art:**
 
 [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
