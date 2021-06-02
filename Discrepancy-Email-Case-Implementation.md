@@ -8,3 +8,7 @@ To implement a new Discrepancy Email Case, follow these steps:
 
 
 **Bjarne, pls explain here how you mark discrepancies now that it supports multiple languages**
+
+- lastly create a variant of the Prefabs>Websites>EmailListing prefab, fill in the case name and difficulty, and assign the first website of the case as the first element of the TabObjectsByState array. Name it "Listing [caseIndex]", and add it to the mission selection
+
+**Julien, pls explain here how to add things to that nowadays**
