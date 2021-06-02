@@ -33,6 +33,8 @@ Welcome to the wiki for Digitective!
 
 [WebsiteDiscrepancy](https://github.com/averyfukawa/Cyberian-Security/wiki/WebsiteDiscrepancy-Documentation)
 
+[RayCasting](https://github.com/averyfukawa/Cyberian-Security/wiki/RayCasting-documentation)
+
 
 **Art:**
 
