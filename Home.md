@@ -22,4 +22,5 @@ Welcome to the wiki for Digitective!
 [Virtual Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
 
 **Scripts:**
+
 [TextComparison](https://github.com/averyfukawa/Cyberian-Security/wiki/TextComparison-documentation)
