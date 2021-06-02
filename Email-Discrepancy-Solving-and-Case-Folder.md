@@ -1,0 +1,3 @@
+This system uses the Scripts CaseFolder and ClickableText to fascilitate the solving of the email discrepancy cases.
+- CaseFolder (handles the various interactions with the folders buttons. It also has functionality that is very similar but not similar enough to be easily inherited from the HelpPageViewer that is used for the navigation of pages within the folder)
+- ClickableText (handles the actual clicks as well as the generation of underlining coordinates for their visualization. For a more detailed overview see TextComparison)
