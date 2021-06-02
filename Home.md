@@ -31,6 +31,9 @@ Welcome to the wiki for Digitective!
 
 [PointCalculation](https://github.com/averyfukawa/Cyberian-Security/wiki/PointsCalculation-documentation)
 
+[WebsiteDiscrepancy](https://github.com/averyfukawa/Cyberian-Security/wiki/WebsiteDiscrepancy-Documentation)
+
+
 **Art:**
 
 [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
