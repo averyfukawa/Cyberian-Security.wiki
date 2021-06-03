@@ -1,7 +1,4 @@
-Welcome to the wiki for Digitective!
-
-***
-
+# Welcome to the wiki for Digitective!
 
 [Naming Conventions Programmers and GIT commits](https://github.com/averyfukawa/Cyberian-Security/wiki/Naming-Conventions-Programmers-and-GIT)
 
@@ -9,9 +6,7 @@ Welcome to the wiki for Digitective!
 
 [Scene Documentation](https://github.com/averyfukawa/Cyberian-Security/wiki/Scene-Documentation)
 
-***
-
-**Functionalities:**
+## Functionalities:
 
 [Help Folder and Stickynotes](https://github.com/averyfukawa/Cyberian-Security/wiki/Help-Folder-and-Sticky-Notes)
 
@@ -27,9 +22,7 @@ Welcome to the wiki for Digitective!
 
 [Discrepancy Solving and Case Folder](https://github.com/averyfukawa/Cyberian-Security/wiki/Email-Discrepancy-Solving-and-Case-Folder)
 
-***
-
-**Scripts:**
+## Scripts:
 
 [TextComparison](https://github.com/averyfukawa/Cyberian-Security/wiki/TextComparison-documentation)
 
@@ -39,8 +32,6 @@ Welcome to the wiki for Digitective!
 
 [RayCasting](https://github.com/averyfukawa/Cyberian-Security/wiki/RayCasting-documentation)
 
-***
-
-**Art:**
+## Art:
 
 [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
