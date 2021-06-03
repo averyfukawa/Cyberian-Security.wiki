@@ -32,6 +32,8 @@
 
 [RayCasting](https://github.com/averyfukawa/Cyberian-Security/wiki/RayCasting-documentation)
 
+[Translation](https://github.com/averyfukawa/Cyberian-Security/wiki/Translation-documentation)
+
 ## Art:
 
 [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
