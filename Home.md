@@ -9,6 +9,8 @@ Welcome to the wiki for Digitective!
 
 [Scene Documentation](https://github.com/averyfukawa/Cyberian-Security/wiki/Scene-Documentation)
 
+***
+
 **Functionalities:**
 
 [Help Folder and Stickynotes](https://github.com/averyfukawa/Cyberian-Security/wiki/Help-Folder-and-Sticky-Notes)
@@ -25,6 +27,8 @@ Welcome to the wiki for Digitective!
 
 [Discrepancy Solving and Case Folder](https://github.com/averyfukawa/Cyberian-Security/wiki/Email-Discrepancy-Solving-and-Case-Folder)
 
+***
+
 **Scripts:**
 
 [TextComparison](https://github.com/averyfukawa/Cyberian-Security/wiki/TextComparison-documentation)
@@ -35,6 +39,7 @@ Welcome to the wiki for Digitective!
 
 [RayCasting](https://github.com/averyfukawa/Cyberian-Security/wiki/RayCasting-documentation)
 
+***
 
 **Art:**
 
