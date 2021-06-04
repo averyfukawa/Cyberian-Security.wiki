@@ -34,6 +34,8 @@
 
 [Translation](https://github.com/averyfukawa/Cyberian-Security/wiki/Translation-documentation)
 
+[Mission Manager](https://github.com/averyfukawa/Cyberian-Security/wiki/Mission-manager)
+
 ## Art:
 
 [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
