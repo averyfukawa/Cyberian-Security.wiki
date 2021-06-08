@@ -1,5 +1,5 @@
 # Functionality
-The mission manager is a system used to add missions to the emailinbox and keep count on completed missions.
+The mission manager is a system used to add missions to the emailinbox and keep count on completed missions.  
 Missions are internally called cases
 
 ## adding missions
