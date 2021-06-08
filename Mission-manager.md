@@ -1,5 +1,6 @@
 # Functionality
 The mission manager is a system used to add missions to the emailinbox and keep count on completed missions.
+Missions are internally called cases
 
 ## adding missions
 Adding new missions is possible by assigning their listing and website to the typewriter game object.
