@@ -14,9 +14,9 @@ Missions have a difficulty up to level 5. Inside the emailbox there is an algori
 #fact check this on tuesday
 example:   
 player level is 2 which means the inbox has the following missions
-2 of difficulty 1
-1 of difficulty 2
-2 of difficulty 3
+1 of difficulty 1
+2 of difficulty 2
+1 of difficulty 3
 
 
 
