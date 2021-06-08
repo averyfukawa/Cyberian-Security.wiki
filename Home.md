@@ -36,7 +36,7 @@
 
 [Mission Manager](https://github.com/averyfukawa/Cyberian-Security/wiki/Mission-manager)
 
-[Save system] (https://github.com/averyfukawa/Cyberian-Security/wiki/Save-system)
+[Save system](https://github.com/averyfukawa/Cyberian-Security/wiki/Save-system)
 
 ## Art:
 
