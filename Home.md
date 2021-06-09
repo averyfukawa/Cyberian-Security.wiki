@@ -38,6 +38,11 @@
 
 [Save system](https://github.com/averyfukawa/Cyberian-Security/wiki/Save-system)
 
+## Editor:  
+[Dialog editor](https://github.com/averyfukawa/Cyberian-Security/wiki/Dialog-editor)  
+
+[Storyline editor](https://github.com/averyfukawa/Cyberian-Security/wiki/Storyline-editor)
+
 ## Art:
 
 [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
