@@ -12,7 +12,7 @@ The playerSaveData class store the following information:
 
 The script is assigned to the typewriter gameobject.
 
-### loading
+## loading
 It also features the loading script. When used this script will load the game back to the saved state.
 
 # Binary saving  
