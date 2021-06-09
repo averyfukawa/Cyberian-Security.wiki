@@ -35,7 +35,7 @@ This custom made dictionary keeps track of all the case prefabs
 This class keeps track of te position of the email in the emailbox. This is used to set the email at the right place when its being loaded.  
 
 ### PrintStatusSave  
-his keeps track of the page if it has been saved or not. In order to avoid that pages are able to be dubble printe 
+his keeps track of the page if it has been saved or not. In order to avoid that pages are able to be printed twice
 
 
 
