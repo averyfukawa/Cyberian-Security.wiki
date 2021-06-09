@@ -38,7 +38,7 @@
 
 [Save system](https://github.com/averyfukawa/Cyberian-Security/wiki/Save-system)
 
-## Editor:  
+## Editors:  
 [Dialog editor](https://github.com/averyfukawa/Cyberian-Security/wiki/Dialog-editor)  
 
 [Storyline editor](https://github.com/averyfukawa/Cyberian-Security/wiki/Storyline-editor)
