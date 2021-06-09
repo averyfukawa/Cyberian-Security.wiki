@@ -1,7 +1,6 @@
 # Functionality
-
+The saving system is a script that saves the current state of the game. It also functions as the loading system
 ## Saving
-The saving system is a script that saves the current state of the game.  
 The playerSaveData class store the following information:
 
 - opened browser tab
