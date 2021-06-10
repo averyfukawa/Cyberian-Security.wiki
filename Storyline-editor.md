@@ -40,5 +40,4 @@ Being marked as a story start removes the abiltiy to connect storyline links to 
 ## fool proof implementations  
 In order to prevent errors that can happen while working inside the editor. The following has been added:  
 - Unable to connect multiple nodes to one. This means only one node can be connected to another one at a time.
-- 
-- bla
+
