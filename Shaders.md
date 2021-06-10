@@ -16,8 +16,8 @@ shdr_TeaTime: Does XYZ
 Best used on a plane. Makes use of the world position to project the cubemap colors along the edges of the bubble texture.
 
 **Parameters:**
-* Bubble shape Texture: Albedo Texture
-* Reflection Cubemap: Cubemap with 4 colours to make a distinct difference among the edges & view direction
+* Bubble shape Texture: Standard Albedo Texture
+* Reflection Cubemap: Cubemap with 5 colours to make a distinct difference among the edges & view direction
 * Cubemap Quality: How the cubemap colours blend into each other, the higher the more it blends
 
 **Helpers:**
@@ -48,7 +48,7 @@ Best used on a plane with a lot of vertex data.
 Contains the Projector for URP package, Caustics video animation, caustics render texture, and projector material. Furthermore contains the primary and secondary normal maps.
 
 ## shdr_fishWiggles:
-[Credit for the idea from the original cginc shader code](https://gist.github.com/josephbk117/26b39677ccee67e40c9b4f129f45c27f)
+[Credit for the idea from the original cginc shader](https://gist.github.com/josephbk117/26b39677ccee67e40c9b4f129f45c27f)
 
 The shader moves the fish vertices along all 3 axes to simulate fish swimming. 
 The Y axis only needs to move up and down, the X axis needs to move the fish left and right but also across the Z axis. So the Z axis feeds its results to the X axis so the body of the fish can shake. 
