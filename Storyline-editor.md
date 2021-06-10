@@ -19,11 +19,24 @@ Once a node has been deleted it will be removed from the editor. All adjacent st
 
 
 ## storyline links
+Storyline links are lines that connect the nodes. Connected nodes are part of a story line. 
 
 ### adding storyline links
+To add a storyline simply click on an outpoint ( The port on the right side of the node) of a node  and simply drag and click on the inpoint ( the port on the left side) of another note. When clicked it will draw a line between the two nodes. This indicates that a storyline has been created.
 
 ### Removing storyline links
+To remove a storyline simply click on the white checkbox in the middle of a storyline link.  
+Story line links will also be removed when a node gets deleted
 
 ### Story start
+Storyline start is an indication that the node is the start of a storyline. This function can be activated by right clicking on a selected node and checking story start.  
+Once checked it will be marked as a start of a storyline.  
+Being marked as a story start removes the abiltiy to connect storyline links to the inpoint of that node. This removes the ability to loop a storyline. 
+**Never loop a storyline the system is not designed to work with that. Looping a storyline will cause it to never appear in the game and thus creating a situation in which the player is never able to finish the game**
 
-## Mission manager implications
+
+## fool proof implementations  
+In order to prevent errors that can happen while working inside the editor. The following has been added:  
+- Unable to connect multiple nodes to one. This means only one node can be connected to another one at a time.
+- 
+- bla
