@@ -4,8 +4,11 @@
 # Functionality
 This editor is a node based editor. Each node is a different case. Through this system you can link them together and they form a storyline. 
 
+
+![test](https://64.media.tumblr.com/eed6b9acb2b09d2d685ad8121c293e49/f125dfe7bdbe4646-5e/s540x810/e01147a5d1a115f2cfd86b330335066245e0382d.png)
 ## nodes
 
+# foto avn nodes
 ### adding nodes
 Adding nodes is simple. Just right click on an empty space and you will get a context menu. Once you hover over add cases you'll get a dropdown menu of available cases that you can add.
 Available cases are ones that have not been added to the editor as a node.
@@ -20,6 +23,8 @@ Once a node has been deleted it will be removed from the editor. All adjacent st
 
 ## storyline links
 Storyline links are lines that connect the nodes. Connected nodes are part of a story line. 
+
+# foto van storline links
 
 ### adding storyline links
 To add a storyline simply click on an outpoint ( The port on the right side of the node) of a node  and simply drag and click on the inpoint ( the port on the left side) of another note. When clicked it will draw a line between the two nodes. This indicates that a storyline has been created.
