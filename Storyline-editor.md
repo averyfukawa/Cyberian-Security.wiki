@@ -4,7 +4,8 @@ This editor is a node based editor. Each node is a different case. Through this 
 
 ## nodes
 
-![single node](https://64.media.tumblr.com/b50d0b43dcffddb4c260fbb10c9b5c54/70acccc61627ebc4-3d/s540x810/4d94aad47de4204f592280f6ea6bdcf41237ed30.png)
+![single node](https://64.media.tumblr.com/b50d0b43dcffddb4c260fbb10c9b5c54/70acccc61627ebc4-3d/s540x810/4d94aad47de4204f592280f6ea6bdcf41237ed30.png)  
+single node in the editor
 
 ### adding nodes
 Adding nodes is simple. Just right click on an empty space and you will get a context menu. Once you hover over add cases you'll get a dropdown menu of available cases that you can add.
@@ -21,7 +22,8 @@ Once a node has been deleted it will be removed from the editor. All adjacent st
 ## storyline links
 Storyline links are lines that connect the nodes. Connected nodes are part of a story line. 
 
-![linked nodes through storyline links](https://64.media.tumblr.com/eed6b9acb2b09d2d685ad8121c293e49/f125dfe7bdbe4646-5e/s540x810/e01147a5d1a115f2cfd86b330335066245e0382d.png)
+![linked nodes through storyline links](https://64.media.tumblr.com/eed6b9acb2b09d2d685ad8121c293e49/f125dfe7bdbe4646-5e/s540x810/e01147a5d1a115f2cfd86b330335066245e0382d.png)  
+connected cases through storyline links
 
 ### adding storyline links
 To add a storyline simply click on an outpoint ( The port on the right side of the node) of a node  and simply drag and click on the inpoint ( the port on the left side) of another note. When clicked it will draw a line between the two nodes. This indicates that a storyline has been created.
