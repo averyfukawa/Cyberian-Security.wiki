@@ -1,13 +1,45 @@
 # Scene Shaders
-shdr_NewToon Shader, shdr_NewToon_Shader_Transparent: Does XYZ
+## shdr_Toon_Unlit, shdr_Toon_Unlit_Trans, shdr_PBRToon, shdr_PBRToon_Trans & Toon Shader Helpers
+The shader influences the albedo/colour channel primarily, it begins at the shadow - a world space normal vector and the current light's direction gets multiplied in a dot product, which then gets remapped to 0 to 0.99. This data then gets combined with a shading gradient texture - preferably with shades from black to white - to give more customization to the way the shadows dissipate. 
 
-shdr_PBRToon, shdr_PBRToon_Trans: Does XYZ
+A fresnel is applied for backlighting, so when you look on the darkest side of an object with this shader you get a rimlight outline. Lastly, there's the gloss - this is kind of like a shine spot usually from the direction you're looking at it. All of these effects get the similar dot product & remapping treatment.
+
+**shdr_Toon_Unlist, shdr_Toon_Unlit_Trans:** Only makes use of the subgraph parameters, transparent one has the added standard transparency vector1 slider.
+
+**shdr_PBRToon, shdr_PBRToon_Trans:**
+
+The main difference for shdr_PBRToon_Trans is that it contains a standard vector1 transparency slider and the render type is transparent.
+
+**Parameters:**
+
+* Albedo Map: Albedo map texture node
+* Colour: Standard RGB colour node
+* Normal Map: Standard normal map texture node
+* Normal Strength: Standard normal strength vector1 slider
+* Tiling: UV tiling vector1
+* Offset: UV offset vector1
+* Metallic: Standard metallic vector1 slider
+* Smoothness: Standard smoothness vector1 slider
+* Transparency (Used by shdr_PBRToon_Trans): Standard transparency vector1 slider
 
 ## shdr_subgraph_toonShader
 
+Where all the magic for the Toon shaders we use for our scene's models happens. It gets further aided by the [AwesomeToonHelper](https://github.com/averyfukawa/Cyberian-Security/wiki/Shaders/) script to dynamically take in light information.
+
+The parameters are all reused by the shaders to properly adjust it.
+
+* Shading Gradient: Gradient texture the shadow will use to diffuse the light across the surface. 
+* Fresnel Size: Fresnel effect applied to the edges when looking directly at the shaded areas, standard vector1 slider to determine its size
+* Fresnel Angle: Angle of coverage the fresnel has
+* Fresnel Intensity: HDR colour node, intensity slider adjusts the intensity of the fresnel
+* Gloss Size: Gloss shine size on the objects
+* Gloss Intensity: HDR Colour node, intensity slider adjusts the intensity of the gloss shine
+* Light 1-6 Colour: Adjust the colour of the lights that hit the object
+* Light 1-6 Direction: Vector3 direction node that adjusts the direction of the light which will affect the shading angle, done automatically by the AwesomeToonHelper script.
+  * Without the Awesome ToonHelper script you can adjust the directions manually
 
 
-## shdr_PBRwithHeight, shdr_PBRwithHeight_Trans & shdr_subgraph_HeightMap:
+## shdr_PBRwithHeight, shdr_PBRwithHeight_Trans & shdr_subgraph_HeightMap
 
 Height maps are no longer supported by Unity's newer versions due to MASK maps, so the subgraph supplements the base 2 shaders which are standard PBR shaders with the basic parameters added. The individual shaders don't do anything special besides being PBR shaders with the subgraph added to them.
 
