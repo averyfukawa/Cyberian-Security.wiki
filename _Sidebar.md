@@ -19,7 +19,7 @@
   * [Mission Manager](https://github.com/averyfukawa/Cyberian-Security/wiki/Mission-manager)
   * [Save system](https://github.com/averyfukawa/Cyberian-Security/wiki/Save-system)
 * [Editors](https://github.com/averyfukawa/Cyberian-Security/wiki#editors)
-  * [Dialog editor](https://github.com/averyfukawa/Cyberian-Security/wiki/Dialog-editor)
+  * [Dialog editor](https://github.com/averyfukawa/Cyberian-Security/wiki/dialogue-editor)
   * [Storyline editor](https://github.com/averyfukawa/Cyberian-Security/wiki/Storyline-editor)
 * [Art](https://github.com/averyfukawa/Cyberian-Security/wiki#art)
   * [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
