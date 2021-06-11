@@ -24,8 +24,12 @@ This dialog node has multiple paths a conversation can go. By inputting differen
 ## multi path node
 Ask Bjarne to showcase
 
-# connecting nodes
+## connecting nodes
 To connect a node simply click on the 
+
+
+## removing nodes
+
 
 # Managing saves
 The dialogs are saved at (ASK Bjarne) . 
