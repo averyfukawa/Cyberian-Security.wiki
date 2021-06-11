@@ -3,14 +3,12 @@ The dialog editor is a node based editor used to create and edit dialogs that ca
 
 
 # nodes
-a node has the following attributes:
-- icon image
-- character name
-- text
-- choice 
-- audio 
-Describe all available nodes here
-
+A node has the following attributes:
+- Icon image
+- Character name
+- Dialog text
+- Choice 
+- Audio 
 
 ## dialog start node
 put in photo
@@ -31,8 +29,6 @@ The dialogs are saved at (ASK Bjarne) .
 
 # loading dialogues
 In the top left you can load a saved dialog.
-
-
 
 # groups
 Is this  a thing?
