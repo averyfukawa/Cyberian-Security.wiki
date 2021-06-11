@@ -7,7 +7,7 @@
   * [Main Menu (Folder Menu)](https://github.com/averyfukawa/Cyberian-Security/wiki/Main-Menu-(Folder-Menu))
   * [Printer and Printing](https://github.com/averyfukawa/Cyberian-Security/wiki/Printer-and-Printing)
   * [Tutorial and Monologue Visualizer](https://github.com/averyfukawa/Cyberian-Security/wiki/Tutorial-and-Monologue-Visualizer)
-  * [https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
+  * [Virtual Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
   * [Browser and Tabs](https://github.com/averyfukawa/Cyberian-Security/wiki/Browser-and-Tabs)
   * [Discrepancy Solving and Case Folder](https://github.com/averyfukawa/Cyberian-Security/wiki/Email-Discrepancy-Solving-and-Case-Folder)
 * [Scripts](https://github.com/averyfukawa/Cyberian-Security/wiki#scripts)
