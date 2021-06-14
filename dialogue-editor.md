@@ -1,3 +1,6 @@
+# note  
+This editor is copied and build upon from https://github.com/Seneral/Node_Editor_Framework/tree/Examples/Dialogue-System
+
 # Functionality
 The dialog editor is a node based editor used to create and edit dialogs that can be used in the game.
 
