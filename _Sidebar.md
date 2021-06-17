@@ -24,4 +24,4 @@
 * [Art](https://github.com/averyfukawa/Cyberian-Security/wiki#art)
   * [Achieving the Liquidwire 2D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/Achieving-the-Liquidwire-2D-art-style)
   * [Shader parameters & Helpers](https://github.com/averyfukawa/Cyberian-Security/wiki/Shaders)
-  * [How to achieve the Liquidwire 3D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/How-to-achieve-the-Liquid-wire-3d-art-style)
+  * [How to achieve the Liquidwire 3D art style](https://github.com/averyfukawa/Cyberian-Security/wiki/How-to-achieve-the-Liquid-wire-art-style-(using-Blender)
