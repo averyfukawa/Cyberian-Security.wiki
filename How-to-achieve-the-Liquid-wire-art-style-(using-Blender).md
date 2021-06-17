@@ -55,6 +55,7 @@ Merge Vertices where the face is flat because them being there doesn't change th
 
 When merging vertices n-gons might occur, this can be solved using the knife tool (K, in Blender) and that will preserve good edge flow and will prevent weird shading, distortion, problems when extruding, etc. 
 Also, It is wise to delete faces at the bottom (and back of the model if it is resting against a wall) because they won't be seen anyway and would just be drawn for no reason.
+Before you export your asset use ctrl+A to apply the scale and other transforms.
 
 ## Workflow for assets that are not using the gradient atlas
 example: Aquarium
