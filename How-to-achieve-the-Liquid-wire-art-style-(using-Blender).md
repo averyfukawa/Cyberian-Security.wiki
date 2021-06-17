@@ -6,7 +6,17 @@ Of course, it depends on what needs to be modeled but in general many of the ass
 People have different approaches to 3D modeling, for this project I liked to keep things separate until the end and worked on one part at a time. For example, if a desk has drawers then I use a separate cube, shape it, duplicate it (our desk had 1 drawer and a door below it), and adjust the shaped cube accordingly. In the end, merge what needs to stay together. This gives more control over the topology than extruding everything, prevent mishaps like non-manifold geometry and lets you easily delete the back faces
 
 ## UVing and Textures for the gradient workflow
-First: Go to the UV editor and choose your texture atlas as the UV image using the folder icon ![](https://gyazo.com/4d7a79ad46cf96ba4ec29171e715b388). It should be visible underneath the UV shells now, add the same texture to the material that is applied to the 3D model, this should allow you to view the texture in the material preview. Then, very important, always unfold. If that is skipped there might be some distortion that could have been fixed easily. Decide in which direction you want the gradient to go and select the faces in edit mode, orient them correctly and scale them on the x-axis and y-axis so it turns into a stripe. Then you can adjust the length of the shell on the Y-axis so it displays the desired gradient look. Turn off the overlays (the icon with two overlapping spheres) in edit move to see the true color. ![](https://im6.ezgif.com/tmp/ezgif-6-22d7ea6b89e1.gif)
+First: Go to the UV editor and choose your texture atlas as the UV image using the folder icon ![](https://gyazo.com/4d7a79ad46cf96ba4ec29171e715b388). It should be visible underneath the UV shells now, add the same texture to the material that is applied to the 3D model, this should allow you to view the texture in the material preview. Then, very important, always unfold. If that is skipped there might be some distortion that could have been fixed easily. Decide in which direction you want the gradient to go and select the faces in edit mode, orient them correctly and scale them on the x-axis and y-axis so it turns into a stripe. Then you can adjust the length of the shell on the Y-axis so it displays the desired gradient look. Turn off the overlays (the icon with two overlapping spheres) in edit move to see the true color. 
+
+
+
+
+
+
+![](https://im6.ezgif.com/tmp/ezgif-6-22d7ea6b89e1.gif)
+
+
+
 
 
 This method makes texture changes very easy because the UV shells can be moved around and you can just change the texture stripe in photoshop if suddenly the color doesn't fit the scene anymore. 
