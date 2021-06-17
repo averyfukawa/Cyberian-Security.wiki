@@ -16,7 +16,7 @@ It is good practice to optimize the assets as much as possible to enable the gam
 Merge Vertices where the face is flat because them being there doesn't change the shape at all ![](https://gyazo.com/874e6f696434c1a3daaceff3f9c64f36). When merging vertices n-gons might occur, this can be solved using the knife tool (K, in Blender) and that will preserve good edge flow and will prevent weird shading, distortion, problems when extruding, etc. 
 Also, It is wise to delete faces at the bottom (and back of the model if it is resting against a wall) because they won't be seen anyway and would just be drawn for no reason.
 
-##Workflow for assets that are not using the gradient atlas
+## Workflow for assets that are not using the gradient atlas
 example: Aquarium
 seaweed: sculpted using the concept art as shape reference, baked down on a plane
 rocks: Originally HP baked onto LP rocks, which didn't look good, in the end: Sculpted HP baked onto plane and arranged in an X
