@@ -18,6 +18,7 @@ Also, It is wise to delete faces at the bottom (and back of the model if it is r
 
 ## Workflow for assets that are not using the gradient atlas
 example: Aquarium
+
 seaweed: sculpted using the concept art as shape reference, baked down on a plane
 
 rocks: Originally HP baked onto LP rocks, which didn't look good, in the end: Sculpted HP baked onto plane and arranged in an X
