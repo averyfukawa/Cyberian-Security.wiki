@@ -37,7 +37,7 @@ You can remove a node simply by richt clicking it. Then select delete and the no
 Nodes can be duplicated by right clicking on them and selected the duplicate option. This will create a copy of the node right next to it.
 
 # Managing saves
-The dialogs are saved at Assets/conversations
+The dialogs are saved at Assets/prefabs/conversations
 
 # loading dialogues
 In the top left in the editor you can load a saved dialog file.
