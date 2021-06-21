@@ -10,6 +10,7 @@
   * [Virtual Screen](https://github.com/averyfukawa/Cyberian-Security/wiki/Virtual-Screen)
   * [Browser and Tabs](https://github.com/averyfukawa/Cyberian-Security/wiki/Browser-and-Tabs)
   * [Discrepancy Solving and Case Folder](https://github.com/averyfukawa/Cyberian-Security/wiki/Email-Discrepancy-Solving-and-Case-Folder)
+  * [Implementing Discrepancy Cases with manual Settings](https://github.com/averyfukawa/Cyberian-Security/wiki/Implementing-new-Discrepancy-Cases-(using-manual-discrepancies))
 * [Scripts](https://github.com/averyfukawa/Cyberian-Security/wiki#scripts)
   * [TextComparison](https://github.com/averyfukawa/Cyberian-Security/wiki/TextComparison-documentation)
   * [PointCalculation](https://github.com/averyfukawa/Cyberian-Security/wiki/PointsCalculation-documentation)
