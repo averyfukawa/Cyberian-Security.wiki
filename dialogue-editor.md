@@ -43,7 +43,7 @@ The dialogs are saved at Assets/conversations
 In the top left in the editor you can load a saved dialog file.
 
 # groups
-By right clicking on the grid you can add a group. This group is a field. You can manually change the size of it. In this field you can drag nodes into and they will become aprt of this group.
+By right clicking on the grid you can add a group. This group is a field. You can manually change the size of it. In this field you can drag nodes into and they will become a part of this group.
 This tool is easy to use for setting up mulitple storylines in a single file.
 
 
