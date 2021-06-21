@@ -21,6 +21,7 @@
 [Browser and Tabs](https://github.com/averyfukawa/Cyberian-Security/wiki/Browser-and-Tabs)
 
 [Discrepancy Solving and Case Folder](https://github.com/averyfukawa/Cyberian-Security/wiki/Email-Discrepancy-Solving-and-Case-Folder)
+
 [Implementing new Discrepancy Cases with manual Settings](https://github.com/averyfukawa/Cyberian-Security/wiki/Implementing-new-Discrepancy-Cases-(using-manual-discrepancies))
 
 ## Scripts:
